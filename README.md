@@ -181,6 +181,7 @@ A proof shows that code meets its contract, not that the contract asks for the r
 - [Guarantee Lab](https://github.com/trapperl/guarantee-lab) - A research prototype that checks a small Rattle function and its contract against an independent policy over every input, using its own interpreter for a limited fragment.
 - [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - A Rust CLI for porting one pure function: it records the original, replays recorded and held-out inputs against the port, mines candidate contracts and hands the accepted ones to Rattle to prove. Its gate is tested against fifteen deliberately cheating ports on a fake toolchain, and it has not yet been run against a real Rattle build. Limited to functions over unsigned integers and booleans.
 - [rattle-assure](https://github.com/EuanSmith2/rattle-assure) - A Claude Code plugin that sets up Rattle and flags what weakens a verdict, such as `proved = False`, unproved modules and axioms.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Zero-dependency Rust CLI and GitHub Action (v0.2.0) that statically checks `.rt`, `.antt`, Bazel, and `*.verdict.axioms` files against 13 rules mapped to `THREAT_MODEL.md` (including vacuous `ensures`/`panics_only_if`, `proved = False`, `extern` FFI, axioms, and proof holes), with `--diff`, `rattle-guard.toml`, SARIF 2.1.0, and offline HTML output. Static analysis only; does not run AnTT.
 
 ### AI agents
 
